@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .grid-container {
+            display: grid;
+            grid-template-columns: auto auto auto auto auto auto;
+        }
+        .grid-item {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="grid-container">
+    <div class="grid-item">Time</div>
+    <div class="grid-item">Topic</div>
+    <div class="grid-item">Activity</div>
+    <div class="grid-item">Time Allotment(mins)</div>
+    <div class="grid-item">Screen</div>
+    <div class="grid-item">Audio</div>
+    <!-- Repeat the above lines for more rows -->
+</div>
+
+<div class="grid-container">
+    <div class="grid-item">3:00-3:05</div>
+
+</body>
+</html>
